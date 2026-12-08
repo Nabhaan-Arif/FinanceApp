@@ -1,0 +1,15 @@
+new_user = True
+------------------------------------------------
+--------------- Please read this ---------------
+------------------------------------------------
+
+Welcome to the finances app. You may use this app to keep a track of your finances and expenses.
+
+1. To start, add a new finance option.
+
+2. Now you may use the app to note down your earnings and expenditures and to keep track of them. You may color code them to make it easier to keep track of.
+
+Thank you!
+
+(Please restart the app)
+
